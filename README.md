@@ -294,6 +294,8 @@ engineering-skills/
 ├── CONTRIBUTING.md           # How to add or change skills
 ├── HOWTO.md                  # Worked end-to-end workflow examples
 ├── LICENSE                   # MIT license
+├── THIRD_PARTY_NOTICES.md    # Upstream sources and licenses
+├── LICENSES/                 # Full text of other licenses
 ├── AGENTS.md                 # Review guidance for agents (CLAUDE.md is an include shim)
 ├── .claude-plugin/           # Plugin and marketplace metadata
 └── skills/                   # One folder per skill — the catalog above is the full list
@@ -331,8 +333,21 @@ engineering-skills/
         └── SKILL.md
 ```
 
+## Origins and credits
+
+Many of these skills started from work that other people shared. We have since rewritten and adapted them.
+
+| Skill | Origin |
+|---|---|
+| `research-codebase`, `create-plan`, `iterate-plan`, `implement-plan`, `validate-plan` | [HumanLayer's Claude Code commands](https://github.com/humanlayer/humanlayer/tree/99abe673498cf8bdcd5f989aebe9406a27185b3b/.claude/commands) (Apache-2.0) |
+| `pr-review-toolkit` | [pr-review-toolkit](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit) by Anthropic (Apache-2.0) |
+| `adversarial-review` | [adversarial-review in noodle](https://github.com/poteto/noodle/tree/main/.agents/skills/adversarial-review) by Lauren Tan (MIT) |
+| `comprehensive-review` | The code quality lens comes from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (MIT) |
+| `deslop-writing` | [skill-deslop](https://github.com/stephenturner/skill-deslop) by Stephen Turner (MIT), which draws on [stop-slop](https://github.com/hardikpandya/stop-slop) by Hardik Pandya (MIT) and [tropes.fyi](https://tropes.fyi) by Ossama Hassanein (CC BY 4.0) |
+| `learn-quiz` | The "Learn Quiz" prompt by Suzanne at Anthropic, [shared by @trq212](https://x.com/trq212/status/2061545633560010826) |
+| `hard-problem` | A multi-agent prompt for the Cycle Double Cover Conjecture. See [protocol origins](skills/hard-problem/references/provenance.md) |
+
 ## License
 
-[MIT](LICENSE), except where a skill's notices state otherwise. Adapted material keeps its upstream license. See the notices for
-[comprehensive-review](skills/comprehensive-review/THIRD_PARTY_NOTICES.md) and
-[deslop-writing](skills/deslop-writing/THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE), except where a notice states otherwise. Adapted material keeps its upstream license.
+See the [third-party notices](THIRD_PARTY_NOTICES.md).
