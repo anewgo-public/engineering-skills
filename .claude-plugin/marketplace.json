@@ -1,0 +1,13 @@
+{
+  "name": "coding-harness",
+  "owner": {
+    "name": "Keng Lim"
+  },
+  "plugins": [
+    {
+      "name": "coding-harness",
+      "source": "./",
+      "description": "Anewgo engineering skills for researching code, planning and verifying changes, focused and multi-agent reviews, cross-model challenges, budgeted problem solving, interactive quizzes, prose editing, and React Effects."
+    }
+  ]
+}
