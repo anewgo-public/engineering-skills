@@ -1,4 +1,4 @@
-# Coding Harness
+# Engineering Skills
 
 A catalog of [Agent Skills](https://agentskills.io/home) for coding assistants, used by engineers and agents at Anewgo.
 Each folder under `skills/` contains a `SKILL.md` entry point and any task-specific references.
